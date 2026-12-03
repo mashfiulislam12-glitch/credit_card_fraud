@@ -17,7 +17,7 @@ def read_sql_data(sql_query:str) -> pd.DataFrame:
         port = os.getenv("DB_PORT")
         db_name = os.getenv("DB_NAME")
 
-        connection_url=f'postgresql+psycopg2://{user}:{password}@{host}:{port}:{db_name}'
+        connection_url=f'postgresql+psycopg2://{user}:{password}@{host}:{port}/{db_name}'
 
         engine=create_engine(connection_url)
 

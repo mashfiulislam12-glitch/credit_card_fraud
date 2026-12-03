@@ -1,0 +1,104 @@
+columns:
+  - time: float
+  - v1: float
+  - v2: float
+  - v3: float
+  - v4: float
+  - v5: float
+  - v6: float
+  - v7: float
+  - v8: float
+  - v9: float
+  - v10: float
+  - v11: float
+  - v12: float
+  - v13: float
+  - v14: float
+  - v15: float
+  - v16: float
+  - v17: float
+  - v18: float
+  - v19: float
+  - v20: float
+  - v21: float
+  - v22: float
+  - v23: float
+  - v24: float
+  - v25: float
+  - v26: float
+  - v27: float
+  - v28: float
+  - amount: float
+  - class: int
+
+numerical_columns:
+  - time
+  - v1
+  - v2
+  - v3
+  - v4
+  - v5
+  - v6
+  - v7
+  - v8
+  - v9
+  - v10
+  - v11
+  - v12
+  - v13
+  - v14
+  - v15
+  - v16
+  - v17
+  - v18
+  - v19
+  - v20
+  - v21
+  - v22
+  - v23
+  - v24
+  - v25
+  - v26
+  - v27
+  - v28
+  - amount
+
+categorical_columns:
+  - class
+
+num_features:
+  - v1
+  - v2
+  - v3
+  - v4
+  - v5
+  - v6
+  - v7
+  - v8
+  - v9
+  - v10
+  - v11
+  - v12
+  - v13
+  - v14
+  - v15
+  - v16
+  - v17
+  - v18
+  - v19
+  - v20
+  - v21
+  - v22
+  - v23
+  - v24
+  - v25
+  - v26
+  - v27
+  - v28
+  - amount
+scale_columns:
+  - amount
+  - time
+
+drop_columns: []
+target_column: class
