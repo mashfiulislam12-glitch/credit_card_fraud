@@ -12,7 +12,6 @@ click==8.5.1
 cloudpickle==3.1.3
 comm==0.2.3
 contourpy==1.4.0
--e git+https://github.com/mashfiulislam12-glitch/credit_card_fraud.git@147aca4d5887bc84720af9c66902327d9b06da95#egg=credit_card_fraud
 cryptography==50.0.2
 cycler==0.12.1
 debugpy==1.8.22
@@ -125,3 +124,23 @@ wcwidth==0.9.5
 websockets==17.4
 wrapt==2.6.0.dev1
 xgboost==3.4.1
+=======
+numpy
+pandas==3.0.6
+matplotlib
+evidently==0.7.23
+seaborn
+scikit-learn
+scipy
+joblib
+fastapi
+uvicorn
+pydantic
+xgboost
+lightgbm
+catboost
+psycopg2-binary
+sqlalchemy
+python-dotenv
+dill
+-e .

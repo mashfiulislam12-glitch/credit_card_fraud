@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+notebooks/data.csv
+notebooks/train_data.npy.DS_Store
+notebooks/train_data.npy
+
+
+# macOS
+.DS_Store
+
+# Generated ML artifacts
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+artifact/data_ingestion
+artifact/data_validation
+artifact/data_transformation/transformed
